@@ -12,9 +12,15 @@
 
 # 🛫 : Reference
 - [kakao devtalk](https://devtalk.kakao.com/)
+- [제주관광공사](https://ijto.or.kr/korean/)
 - [Paullab](https://paullab.co.kr/)
+- [VisitJeju](https://visitjeju.net/kr)
 - [Photo Jeju](http://photo.visitjeju.net)
 - [구석구석](https://korean.visitkorea.or.kr/main/main.do)
 - [대한민국 행정구역](http://www.gisdeveloper.co.kr/?p=2332)
 - [GIS 기초 지식](https://colinkang.tistory.com/m/128)
+
+## JEJU 장소 데이터
 - [공공데이터포털](https://www.data.go.kr/)
+- [제주데이터허브](https://www.jejudatahub.net/)
+- [제주관광 빅데이터 서비스 플랫폼](https://www.visitjeju.net/kr/bigdatamap/)
