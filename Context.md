@@ -1,3 +1,9 @@
+## 패키지 구조
+<div align="center">
+ <img width="173" alt="image" src="https://github.com/MTVS-third-study/adregamdi/assets/115992753/298f2cf4-b521-404c-b67b-c58f54fe2378">
+</div>
+
+
 ## com.ohgiraffers.adregamdi.User
 
 ### command
