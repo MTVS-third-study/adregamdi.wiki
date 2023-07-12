@@ -6,3 +6,12 @@
 
 # 🧸: DataBase
 - [DataBase](https://github.com/MTVS-third-study/adregamdi/wiki/DataBase)
+
+# 🛫 : Reference
+- [kakao devtalk](https://devtalk.kakao.com/)
+- [Paullab](https://paullab.co.kr/)
+- [Photo Jeju](http://photo.visitjeju.net)
+- [구석구석](https://korean.visitkorea.or.kr/main/main.do)
+- [대한민국 행정구역](http://www.gisdeveloper.co.kr/?p=2332)
+- [GIS 기초 지식](https://colinkang.tistory.com/m/128)
+- [공공데이터포털](https://www.data.go.kr/)
