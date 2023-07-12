@@ -13,6 +13,7 @@
 
 # 🧸: DataBase
 - [DataBase](https://github.com/MTVS-third-study/adregamdi/wiki/DataBase)
+- [Place Data]()
 
 # 🛫 : Reference
 
