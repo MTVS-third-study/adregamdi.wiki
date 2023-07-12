@@ -4,6 +4,9 @@
 - [Figma](https://github.com/MTVS-third-study/adregamdi/wiki/Figma)
 - [Schedule]()
 
+# 📒 : Meeting Note
+- []
+
 # 📦 : Package
 - [Context](https://github.com/MTVS-third-study/adregamdi/wiki/Context)
 
