@@ -2,6 +2,7 @@
 - [Commit](https://github.com/MTVS-third-study/adregamdi/wiki/Commit-%EB%A9%94%EC%84%B8%EC%A7%80-%EC%96%91%EC%8B%9D)
 - [Miro](https://github.com/MTVS-third-study/adregamdi/wiki/MIRO)
 - [Figma](https://github.com/MTVS-third-study/adregamdi/wiki/Figma)
+- [Issue Templates]()
 - [Schedule]()
 
 # 📒 : Meeting Note
