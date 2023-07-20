@@ -6,7 +6,7 @@
 - [Schedule]()
 
 # 🌠: Deployment
-- [서버 배포 방법]() 
+- [서버 배포 방법](https://github.com/MTVS-third-study/adregamdi/wiki/%EC%84%9C%EB%B2%84-%EB%B0%B0%ED%8F%AC-%EB%B0%A9%EB%B2%95) 
 
 # 📒 : Meeting Note
 - [7/3](https://github.com/MTVS-third-study/adregamdi/wiki/7%EC%9B%94-3%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
