@@ -29,6 +29,7 @@
 - [구석구석](https://korean.visitkorea.or.kr/main/main.do)
 - [대한민국 행정구역](http://www.gisdeveloper.co.kr/?p=2332)
 - [GIS 기초 지식](https://colinkang.tistory.com/m/128)
+- [위시빈](https://www.wishbeen.co.kr/write-schedule)
 
 ## JEJU 장소 데이터
 - [공공데이터포털](https://www.data.go.kr/)
